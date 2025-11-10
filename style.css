@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+
+.hero{
+    height: 100vh;
+    background-image: url("assets/spiderman-red-background-desktop-wallpaper-preview.jpg") ;
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+    color:beige;
+}
+
+
+.hero h1{
+    padding-top:10% ;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-align: center;
+    align-items: center;
+}
+
+.timebox{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.time{
+    text-align: center;
+    margin: 15px;
+}
+
+.time h2{
+    font-size: 5rem;
+    font-weight: 100;
+}
+
+@media (max-width: 576px)  {
+    h1{
+        font-size: 15px;
+        color: rgb(8, 51, 87);
+    }
+
+
+    .time{
+        font-size: 5px;
+          margin: 5px;
+          gap: 1.0rem;
+    }
+
+    .time h2{
+        font-size: 3rem;
+        justify-content: space-between;
+        color: slateblue;
+        padding: 5px;
+    }
+    .hero{
+         
+        background-position: center;
+        padding: 10px
+    }
+
+   
+
+    .timebox{
+       font-size: medium;
+       gap: 10px;
+       padding: 5px;
+
+
+
+    }
+
+    .time p{
+        font-size: 15px;
+         color: slateblue;
+    }
+}
